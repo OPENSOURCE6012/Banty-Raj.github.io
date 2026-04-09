@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banty Raj | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-primary: #f1f5f9;
+            --text-secondary: #94a3b8;
+            --accent: #38bdf8;
+            --accent-hover: #0ea5e9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            letter-spacing: -0.025em;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--accent);
+            font-weight: 400;
+            margin-bottom: 20px;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .social-links a {
+            color: var(--text-primary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            padding: 8px 16px;
+            border: 1px solid var(--text-secondary);
+            border-radius: 6px;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+            background: rgba(56, 189, 248, 0.1);
+        }
+
+        section {
+            margin-bottom: 50px;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            border-bottom: 2px solid var(--card-bg);
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+            color: var(--text-primary);
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 24px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .card h3 {
+            color: var(--accent);
+            margin-bottom: 8px;
+        }
+
+        .card-meta {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            margin-bottom: 12px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+            gap: 12px;
+        }
+
+        .skill-tag {
+            background: rgba(56, 189, 248, 0.1);
+            color: var(--accent);
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            text-align: center;
+            border: 1px solid rgba(56, 189, 248, 0.2);
+        }
+
+        ul {
+            list-style-type: none;
+        }
+
+        li {
+            margin-bottom: 8px;
+            position: relative;
+            padding-left: 20px;
+            color: var(--text-secondary);
+        }
+
+        li::before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: var(--text-secondary);
+            font-size: 0.8rem;
+            border-top: 1px solid var(--card-bg);
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            .social-links { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Banty Raj</h1>
+        <p class="subtitle">Cloud & AI Engineer | Electrical & Electronics Engineer</p>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/banty-raj-032170267" target="_blank">LinkedIn</a>
+            <a href="https://github.com/OPENSOURCE6012" target="_blank">GitHub</a>
+            <a href="mailto:your-email@example.com">Contact Me</a>
+        </div>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p style="color: var(--text-secondary);">
+            Bridging the gap between <strong>Electrical Engineering</strong> and <strong>Decentralized AI systems</strong>. 
+            I specialize in building cloud-based AI agent frameworks, focusing on security, scalability, and 
+            automation within the AWS and GCP ecosystems.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Arsenal</h2>
+        <div class="skills-grid">
+            <div class="skill-tag">Python</div>
+            <div class="skill-tag">AWS & GCP</div>
+            <div class="skill-tag">AI Agent Systems</div>
+            <div class="skill-tag">Cybersecurity</div>
+            <div class="skill-tag">Machine Learning</div>
+            <div class="skill-tag">Azure</div>
+            <div class="skill-tag">Networking</div>
+            <div class="skill-tag">Power Systems</div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <h2>Experience</h2>
+        <div class="card">
+            <h3>Shamgar Software Solutions</h3>
+            <p class="card-meta">Cloud Associate | AWS Healthcare Data</p>
+            <ul>
+                <li>Managed large-scale AWS healthcare datasets for machine learning applications.</li>
+                <li>Optimized cloud storage workflows to enhance data retrieval efficiency.</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>ServiceNow</h3>
+            <p class="card-meta">Technical Intern</p>
+            <ul>
+                <li>Learned enterprise workflow automation within the ServiceNow ecosystem.</li>
+                <li>Assisted in streamlining business processes through platform configurations.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Featured Projects</h2>
+        <div class="card">
+            <h3>Sports Asset Protection Framework</h3>
+            <p class="card-meta">Python • GCP • MCP</p>
+            <p>Developed a decentralized AI agent system for digital asset protection in the sports industry.</p>
+        </div>
+        <div class="card">
+            <h3>AI Power Systems Optimization</h3>
+            <p class="card-meta">Machine Learning • Electrical Engineering</p>
+            <p>Implemented ML models to predict and optimize performance in smart power grid systems.</p>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <div class="card">
+            <h3>Bakhtiyarpur College of Engineering</h3>
+            <p class="card-meta">B.Tech in Electrical and Electronics Engineering</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Banty Raj. Built with Code and Coffee.</p>
+    </footer>
+</div>
+
+</body>
+</html>
